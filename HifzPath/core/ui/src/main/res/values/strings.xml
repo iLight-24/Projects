@@ -1,0 +1,111 @@
+<resources>
+    <!-- Top bar -->
+    <string name="menu">Menu</string>
+    <string name="new_badge">NEW</string>
+    <string name="hint_hints">Hints</string>
+    <string name="hint_achievements">Achievements</string>
+    <string name="hint_multiplayer">Multiplayer</string>
+    <string name="hint_leaderboard">Leaderboard</string>
+    <string name="title_leaderboard">Leaderboard</string>
+    <string name="subtitle_leaderboard">Compete with fellow reciters</string>
+    <string name="leaderboard_category_day">Today</string>
+    <string name="leaderboard_category_week">This Week</string>
+    <string name="leaderboard_category_month">This Month</string>
+    <string name="leaderboard_category_all_time">All Time</string>
+    <string name="leaderboard_metric_words">Words</string>
+    <string name="leaderboard_metric_letters">Letters</string>
+    <string name="leaderboard_metric_ayahs">Ayahs</string>
+    <string name="leaderboard_metric_points">Points</string>
+    <string name="leaderboard_rankings">Rankings</string>
+    <string name="leaderboard_reciters_count">%1$d reciters</string>
+    <string name="leaderboard_you">You</string>
+    <string name="leaderboard_you_badge">YOU</string>
+    <string name="leaderboard_your_rank">Your Rank</string>
+    <string name="leaderboard_level">Lv. %1$d</string>
+    <string name="leaderboard_tier_level">%1$s · Lv. %2$d</string>
+    <string name="leaderboard_tier_level_streak">%1$s · Lv. %2$d · 🔥%3$d</string>
+    <string name="leaderboard_pts_format">%1$s pts</string>
+    <string name="leaderboard_rank_overflow">#100+</string>
+    <string name="leaderboard_rank_up">🚀 +%1$d %2$s to rank up!</string>
+    <string name="leaderboard_sign_in_title">Sign in to see rankings</string>
+    <string name="leaderboard_sign_in_subtitle">Join the community and compete with other reciters!</string>
+    <string name="leaderboard_sign_in">Sign In</string>
+    <string name="leaderboard_empty_day">New day, fresh start!</string>
+    <string name="leaderboard_empty_week">New week, new goals!</string>
+    <string name="leaderboard_empty_month">New month ahead!</string>
+    <string name="leaderboard_empty_all_time">No data yet</string>
+    <string name="leaderboard_empty_subtitle">Be the first to earn some %1$s!</string>
+    <string name="tier_bronze">Bronze</string>
+    <string name="tier_silver">Silver</string>
+    <string name="tier_gold">Gold</string>
+    <string name="tier_platinum">Platinum</string>
+    <string name="tier_diamond">Diamond</string>
+    <string name="tier_legend">Legend</string>
+    <string name="hint_pinned">Pinned Surahs</string>
+
+    <!-- Ayah display card -->
+    <string name="ayah_to_recite">Ayah to Recite</string>
+    <string name="audio">Audio</string>
+    <string name="play_audio">Play audio</string>
+    <string name="show">Show</string>
+    <string name="hide">Hide</string>
+    <string name="show_text">Show text</string>
+    <string name="hide_text">Hide text</string>
+    <string name="translate">Translate</string>
+    <string name="toggle_translation">Toggle translation</string>
+    <string name="increase_font_size">Increase font size</string>
+    <string name="decrease_font_size">Decrease font size</string>
+
+    <!-- Bottom bar -->
+    <string name="start_recording">Start recording</string>
+    <string name="ayah_number">Ayah %d</string>
+    <string name="previous_ayah">Previous ayah</string>
+    <string name="reset">Reset</string>
+    <string name="next_ayah">Next ayah</string>
+    <string name="mushaf_view">Mushaf view</string>
+    <string name="expand">Expand</string>
+
+    <!-- Hero greeting -->
+    <string name="quran_quote">"Indeed, this Quran guides to that which is most suitable."</string>
+    <string name="greeting_morning">Morning practice session</string>
+    <string name="greeting_afternoon">Afternoon practice session</string>
+    <string name="greeting_evening">Evening practice session</string>
+    <string name="greeting_night">Night practice session</string>
+
+    <!-- Global counter -->
+    <string name="live">LIVE</string>
+    <string name="ayahs_recited_globally">AYAHS RECITED GLOBALLY</string>
+
+    <!-- Home screen -->
+    <string name="greeting_morning_name">Good morning, %s ☀️</string>
+    <string name="greeting_afternoon_name">Good afternoon, %s 🌤️</string>
+    <string name="greeting_evening_name">Good evening, %s 🌙</string>
+    <string name="greeting_night_name">Peace be upon you, %s 🌙</string>
+    <string name="greeting_morning_anon">Good morning ☀️</string>
+    <string name="greeting_afternoon_anon">Good afternoon 🌤️</string>
+    <string name="greeting_evening_anon">Good evening 🌙</string>
+    <string name="greeting_night_anon">Peace be upon you 🌙</string>
+    <string name="stat_points">Points</string>
+    <string name="stat_ayahs">Ayahs</string>
+    <string name="stat_streak">Streak</string>
+    <string name="stat_progress">Progress</string>
+    <string name="stat_level">Level %d</string>
+    <string name="stat_days">%d days</string>
+    <string name="stat_best">Best: %d</string>
+    <string name="stat_surahs">%d / 114</string>
+    <string name="stat_ayah_percent">%.1f%% of Quran</string>
+    <string name="start_reciting">Start Reciting</string>
+    <string name="continue_from">Continue from %1$s, Ayah %2$d</string>
+    <string name="quick_actions">Quick Actions</string>
+
+    <!-- Daily goal -->
+    <string name="daily_goal">Daily Goal</string>
+    <string name="daily_goal_count">%1$d / %2$d Ayahs</string>
+    <string name="daily_goal_complete">Goal reached! MashaAllah! 🎉</string>
+
+    <!-- Up Next preview -->
+    <string name="up_next">UP NEXT</string>
+
+    <!-- Global counter context -->
+    <string name="your_contribution">Your contribution: %s ayahs</string>
+</resources>

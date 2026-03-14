@@ -1,0 +1,14 @@
+<resources>
+    <string name="quiz_title">اختبار الحفظ</string>
+    <string name="quiz_start_headline">اختبر حفظك للقرآن</string>
+    <string name="quiz_start_subtitle">أسئلة متنوعة لتقوية حفظك</string>
+    <string name="quiz_start_button">ابدأ الاختبار</string>
+    <string name="quiz_question_counter">سؤال %1$d / %2$d</string>
+    <string name="quiz_next">← التالي</string>
+    <string name="quiz_result_title">النتيجة</string>
+    <string name="quiz_result_excellent">ما شاء الله! أداء ممتاز</string>
+    <string name="quiz_result_good">أحسنت! استمر في التحسن</string>
+    <string name="quiz_result_ok">جيد، واصل المراجعة</string>
+    <string name="quiz_result_retry">حاول مرة أخرى، لا تيأس</string>
+    <string name="quiz_new">اختبار جديد</string>
+</resources>

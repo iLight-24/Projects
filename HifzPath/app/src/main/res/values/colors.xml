@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand colors (splash screen & legacy XML) -->
+    <color name="hifzpath_primary">#FF3AB576</color>
+    <color name="hifzpath_primary_dark">#FF28845A</color>
+    <color name="hifzpath_secondary">#FFD4AF37</color>
+    <color name="hifzpath_background_light">#FFF7F9F9</color>
+    <color name="hifzpath_background_dark">#FF1A1D1C</color>
+    <color name="hifzpath_surface_dark">#FF252A28</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

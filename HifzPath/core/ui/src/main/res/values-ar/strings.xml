@@ -1,0 +1,105 @@
+<resources>
+    <!-- Top bar -->
+    <string name="menu">القائمة</string>
+    <string name="new_badge">جديد</string>
+    <string name="hint_hints">تلميحات</string>
+    <string name="hint_achievements">الإنجازات</string>
+    <string name="hint_multiplayer">متعدد اللاعبين</string>
+    <string name="hint_leaderboard">لوحة المتصدرين</string>
+    <string name="title_leaderboard">المتصدرون</string>
+    <string name="subtitle_leaderboard">تنافس مع زملائك القرّاء</string>
+    <string name="leaderboard_category_day">اليوم</string>
+    <string name="leaderboard_category_week">هذا الأسبوع</string>
+    <string name="leaderboard_category_month">هذا الشهر</string>
+    <string name="leaderboard_category_all_time">طوال الوقت</string>
+    <string name="leaderboard_metric_words">كلمات</string>
+    <string name="leaderboard_metric_letters">حروف</string>
+    <string name="leaderboard_metric_ayahs">آيات</string>
+    <string name="leaderboard_metric_points">نقاط</string>
+    <string name="leaderboard_rankings">الترتيب</string>
+    <string name="leaderboard_reciters_count">%1$d قارئ</string>
+    <string name="leaderboard_you">أنت</string>
+    <string name="leaderboard_you_badge">أنت</string>
+    <string name="leaderboard_your_rank">ترتيبك</string>
+    <string name="leaderboard_level">م. %1$d</string>
+    <string name="leaderboard_tier_level">%1$s · م. %2$d</string>
+    <string name="leaderboard_tier_level_streak">%1$s · م. %2$d · 🔥%3$d</string>
+    <string name="leaderboard_pts_format">%1$s نقطة</string>
+    <string name="leaderboard_rank_overflow">+100#</string>
+    <string name="leaderboard_rank_up">🚀 +%1$d %2$s للترقّي!</string>
+    <string name="leaderboard_sign_in_title">سجّل الدخول لعرض الترتيب</string>
+    <string name="leaderboard_sign_in_subtitle">انضم للمجتمع وتنافس مع القرّاء الآخرين!</string>
+    <string name="leaderboard_sign_in">تسجيل الدخول</string>
+    <string name="leaderboard_empty_day">يوم جديد، بداية جديدة!</string>
+    <string name="leaderboard_empty_week">أسبوع جديد، أهداف جديدة!</string>
+    <string name="leaderboard_empty_month">شهر جديد أمامك!</string>
+    <string name="leaderboard_empty_all_time">لا توجد بيانات بعد</string>
+    <string name="leaderboard_empty_subtitle">كن أول من يحصل على بعض %1$s!</string>
+    <string name="tier_bronze">برونزي</string>
+    <string name="tier_silver">فضّي</string>
+    <string name="tier_gold">ذهبي</string>
+    <string name="tier_platinum">بلاتيني</string>
+    <string name="tier_diamond">ماسي</string>
+    <string name="tier_legend">أسطوري</string>
+    <string name="hint_pinned">السور المثبتة</string>
+
+    <!-- Ayah display card -->
+    <string name="ayah_to_recite">الآية للتلاوة</string>
+    <string name="audio">صوت</string>
+    <string name="play_audio">تشغيل الصوت</string>
+    <string name="show">إظهار</string>
+    <string name="hide">إخفاء</string>
+    <string name="show_text">إظهار النص</string>
+    <string name="hide_text">إخفاء النص</string>
+    <string name="translate">ترجمة</string>
+    <string name="toggle_translation">تبديل الترجمة</string>
+    <string name="increase_font_size">تكبير الخط</string>
+    <string name="decrease_font_size">تصغير الخط</string>
+
+    <!-- Bottom bar -->
+    <string name="start_recording">ابدأ التسجيل</string>
+    <string name="ayah_number">آية %d</string>
+    <string name="previous_ayah">الآية السابقة</string>
+    <string name="reset">إعادة تعيين</string>
+    <string name="next_ayah">الآية التالية</string>
+    <string name="mushaf_view">عرض المصحف</string>
+    <string name="expand">توسيع</string>
+
+    <!-- Hero greeting -->
+    <string name="quran_quote">"إِنَّ هَٰذَا الْقُرْآنَ يَهْدِي لِلَّتِي هِيَ أَقْوَمُ"</string>
+    <string name="greeting_morning">جلسة تدريب صباحية</string>
+    <string name="greeting_afternoon">جلسة تدريب بعد الظهر</string>
+    <string name="greeting_evening">جلسة تدريب مسائية</string>
+    <string name="greeting_night">جلسة تدريب ليلية</string>
+
+    <!-- Global counter -->
+    <string name="live">مباشر</string>
+    <string name="ayahs_recited_globally">آيات تُليت حول العالم</string>
+
+    <!-- Home screen -->
+    <string name="greeting_morning_name">صباح الخير، %s ☀️</string>
+    <string name="greeting_afternoon_name">مساء الخير، %s 🌤️</string>
+    <string name="greeting_evening_name">مساء النور، %s 🌙</string>
+    <string name="greeting_night_name">السلام عليكم، %s 🌙</string>
+    <string name="greeting_morning_anon">صباح الخير ☀️</string>
+    <string name="greeting_afternoon_anon">مساء الخير 🌤️</string>
+    <string name="greeting_evening_anon">مساء النور 🌙</string>
+    <string name="greeting_night_anon">السلام عليكم 🌙</string>
+    <string name="stat_points">نقاط</string>
+    <string name="stat_ayahs">آيات</string>
+    <string name="stat_streak">التتابع</string>
+    <string name="stat_progress">التقدّم</string>
+    <string name="stat_level">المستوى %d</string>
+    <string name="stat_days">%d يوم</string>
+    <string name="stat_best">الأفضل: %d</string>
+    <string name="stat_surahs">%d / 114</string>
+    <string name="start_reciting">ابدأ التلاوة</string>
+    <string name="continue_from">أكمل من %1$s، آية %2$d</string>
+    <string name="quick_actions">إجراءات سريعة</string>
+    <string name="daily_goal">الهدف اليومي</string>
+    <string name="daily_goal_count">%1$d / %2$d آيات</string>
+    <string name="daily_goal_complete">تم تحقيق الهدف! ما شاء الله! 🎉</string>
+    <string name="up_next">التالي</string>
+    <string name="stat_ayah_percent">%.1f%% من القرآن</string>
+    <string name="your_contribution">مساهمتك: %s آيات</string>
+</resources>

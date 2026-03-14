@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "25685471403",
+    "firebase_url": "https://hifzpath-default-rtdb.firebaseio.com",
+    "project_id": "hifzpath",
+    "storage_bucket": "hifzpath.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:25685471403:android:472f6561d19c29639f07ee",
+        "android_client_info": {
+          "package_name": "com.hifzpath.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "25685471403-ou9drqjp9t5p146b56nvhf19jkrkmu37.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hifzpath.app",
+            "certificate_hash": "01b7d7581306f8ed71026be9b333a1a6727ce552"
+          }
+        },
+        {
+          "client_id": "25685471403-kv8cqf742u0h9ekr38j04l6107b34tgi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7wtiAfh6nStMIS3YFKoQHF4Ca-U29TYU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "25685471403-kv8cqf742u0h9ekr38j04l6107b34tgi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

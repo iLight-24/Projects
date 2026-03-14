@@ -1,0 +1,326 @@
+{
+    "rules": {
+        ".read": false,
+        ".write": false,
+        "globalCounter": {
+            ".read": true,
+            ".write": "newData.isNumber() && (!data.exists() || newData.val() == data.val() + 1)",
+            ".validate": "newData.isNumber() && newData.val() >= 0"
+        },
+        "metadata": {
+            ".read": true,
+            ".write": "auth != null"
+        },
+        "activityLogs": {
+            ".read": "auth != null && auth.uid == '4O3vxnEhtcOeqQsXbbpzAfrl0W22'",
+            "$userId": {
+                ".write": "(auth != null && auth.uid == $userId) || $userId.beginsWith('guest_')",
+                "$date": {
+                    ".indexOn": ["t"],
+                    ".validate": "$date.matches(/^\\d{4}-\\d{2}-\\d{2}$/)",
+                    "$logId": {
+                        ".validate": "newData.hasChildren(['t', 'e'])"
+                    }
+                }
+            }
+        },
+        "userActivityStats": {
+            ".read": "auth != null && auth.uid == '4O3vxnEhtcOeqQsXbbpzAfrl0W22'",
+            ".indexOn": ["lastActivity", "totalEvents", "totalPoints"],
+            "$userId": {
+                ".write": "(auth != null && auth.uid == $userId) || $userId.beginsWith('guest_')"
+            }
+        },
+        "activityIndex": {
+            ".read": "auth != null && auth.uid == '4O3vxnEhtcOeqQsXbbpzAfrl0W22'",
+            "recentByUser": {
+                ".indexOn": ["t"],
+                "$userId": {
+                    ".write": "(auth != null && auth.uid == $userId) || $userId.beginsWith('guest_')",
+                    ".validate": "newData.hasChildren(['t', 'e'])"
+                }
+            }
+        },
+        "recentActivity": {
+            ".read": true,
+            ".indexOn": ["timestamp"],
+            "$activityId": {
+                ".write": "auth != null || newData.child('userId').val().beginsWith('guest_')",
+                ".validate": "newData.hasChildren(['userId', 'timestamp']) && newData.child('timestamp').isNumber()"
+            }
+        },
+        "users": {
+            ".indexOn": [
+                "stats/lastUpdated",
+                "stats/totalAyahsCompleted",
+                "stats/currentStreak",
+                "stats/totalPoints"
+            ],
+            ".read": "auth != null && auth.uid == '4O3vxnEhtcOeqQsXbbpzAfrl0W22'",
+            "$uid": {
+                ".read": "auth != null && (auth.uid == $uid || auth.uid == '4O3vxnEhtcOeqQsXbbpzAfrl0W22')",
+                ".write": "auth != null && (auth.uid == $uid || auth.uid == '4O3vxnEhtcOeqQsXbbpzAfrl0W22')",
+                "stats": {
+                    "totalPoints": {
+                        ".validate": "newData.isNumber() && newData.val() >= 0 && (!data.exists() || !data.isNumber() || newData.val() <= data.val() + 50000)"
+                    },
+                    "lifetimePointsEarned": {
+                        ".validate": "newData.isNumber() && newData.val() >= 0"
+                    },
+                    "lifetimePointsSpent": {
+                        ".validate": "newData.isNumber() && newData.val() >= 0"
+                    },
+                    "streakFreezes": {
+                        ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 5"
+                    }
+                },
+                "objectives": {
+                    "currentTier": {
+                        ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 12"
+                    },
+                    "tiersCompleted": {
+                        "$tierIndex": {
+                            ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 12"
+                        }
+                    },
+                    "rewards": {
+                        "streakFreezes": {
+                            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 5"
+                        }
+                    }
+                },
+                "challenges": {
+                    "$date": {
+                        ".validate": "$date.matches(/^\\d{4}-\\d{2}-\\d{2}$/)",
+                        "completed": {
+                            "$challengeIndex": {
+                                ".validate": "newData.isString()"
+                            }
+                        }
+                    }
+                },
+                "dailyActivity": {
+                    "$date": {
+                        ".validate": "$date.matches(/^\\d{4}-\\d{2}-\\d{2}$/)",
+                        "pointsEarned": {
+                            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 500000 && (!data.exists() || (newData.val() >= data.val() && newData.val() <= data.val() + 55000))"
+                        },
+                        "wordsRecited": {
+                            ".validate": "newData.isNumber() && newData.val() >= 0"
+                        }
+                    }
+                },
+                "quranProgress": {
+                    "summary": {
+                        "totalVersesRecited": {
+                            ".validate": "newData.isNumber() && newData.val() >= 0"
+                        },
+                        "totalSurahsStarted": {
+                            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 114"
+                        },
+                        "totalSurahsCompleted": {
+                            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 114"
+                        },
+                        "totalKhatms": {
+                            ".validate": "newData.isNumber() && newData.val() >= 0"
+                        }
+                    },
+                    "surahs": {
+                        "$surahNumber": {
+                            ".validate": "$surahNumber.matches(/[1-9]/) || $surahNumber.matches(/[1-9][0-9]/) || $surahNumber.matches(/10[0-9]/) || $surahNumber.matches(/11[0-4]/)",
+                            "s": {
+                                ".validate": "newData.isString() && (newData.val() == 'N' || newData.val() == 'P' || newData.val() == 'C')"
+                            },
+                            "p": {
+                                ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 100"
+                            },
+                            "c": {
+                                ".validate": "newData.isNumber() && newData.val() >= 0"
+                            },
+                            "t": {
+                                ".validate": "newData.isNumber() && newData.val() >= 0"
+                            },
+                            "k": {
+                                ".validate": "newData.isNumber() && newData.val() >= 0"
+                            }
+                        }
+                    }
+                },
+                "progress": {
+                    "$surahNumber": {
+                        ".validate": "$surahNumber.matches(/[1-9]/) || $surahNumber.matches(/[1-9][0-9]/) || $surahNumber.matches(/10[0-9]/) || $surahNumber.matches(/11[0-4]/)",
+                        "versesCompleted": {
+                            ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 300"
+                        },
+                        "lastActivityAt": {
+                            ".validate": "newData.isNumber() && newData.val() >= 0"
+                        },
+                        "khatmCount": {
+                            ".validate": "newData.isNumber() && newData.val() >= 0"
+                        },
+                        "memorizedVerses": {
+                            ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 300"
+                        },
+                        "memorizedAyahs": {
+                            ".validate": "newData.isNumber() && newData.val() >= 0"
+                        },
+                        "memorizedKhatmCount": {
+                            ".validate": "newData.isNumber() && newData.val() >= 0"
+                        },
+                        "totalRecitations": {
+                            ".validate": "newData.isNumber() && newData.val() >= 0"
+                        },
+                        "lastVerseRecited": {
+                            ".validate": "newData.isNumber() && newData.val() >= 0"
+                        }
+                    }
+                }
+            }
+        },
+        "surahProgress": {
+            ".read": "auth != null && auth.uid == '4O3vxnEhtcOeqQsXbbpzAfrl0W22'",
+            "$surahNumber": {
+                ".read": "auth != null",
+                "users": {
+                    "$uid": {
+                        ".read": "auth != null && (auth.uid == $uid || auth.uid == '4O3vxnEhtcOeqQsXbbpzAfrl0W22')",
+                        ".write": "auth != null && (auth.uid == $uid || auth.uid == '4O3vxnEhtcOeqQsXbbpzAfrl0W22')",
+                        ".validate": "newData.hasChildren(['verses', 'lastUpdatedAt'])",
+                        "verses": {
+                            ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 300"
+                        },
+                        "completedCount": {
+                            ".validate": "newData.isNumber() && newData.val() >= 0"
+                        },
+                        "totalRecitations": {
+                            ".validate": "newData.isNumber() && newData.val() >= 0"
+                        },
+                        "timesCompleted": {
+                            ".validate": "newData.isNumber() && newData.val() >= 0"
+                        },
+                        "totalPoints": {
+                          ".validate": "newData.isNumber() && newData.val() >= 0 && (!data.exists() || (newData.val() >= data.val() && newData.val() <= data.val() + 55000))"
+                        },
+                        "status": {
+                            ".validate": "newData.isString() && (newData.val() == 'not_started' || newData.val() == 'in_progress' || newData.val() == 'completed')"
+                        }
+                    }
+                }
+            }
+        },
+        "leaderboard": {
+            ".read": true,
+            ".indexOn": [
+                "points",
+                "weeklyPoints",
+                "streak"
+            ],
+            "points": {
+                "$uid": {
+                    ".write": "auth != null && (auth.uid == $uid || auth.uid == '4O3vxnEhtcOeqQsXbbpzAfrl0W22')",
+                    ".validate": "newData.hasChildren(['displayName', 'points', 'lastUpdated']) && newData.child('points').isNumber() && newData.child('points').val() >= 0 && (!data.child('points').exists() || (newData.child('points').val() >= data.child('points').val() && newData.child('points').val() <= data.child('points').val() + 55000))"
+                }
+            },
+            "weekly": {
+                "$uid": {
+                    ".write": "auth != null && (auth.uid == $uid || auth.uid == '4O3vxnEhtcOeqQsXbbpzAfrl0W22')",
+                    ".validate": "newData.hasChildren(['displayName', 'points', 'weekStart']) && newData.child('points').isNumber()"
+                }
+            }
+        },
+        "publicLeaderboard": {
+            ".read": "auth != null",
+            ".indexOn": [
+                "totalPoints",
+                "totalAyahs",
+                "totalWords",
+                "currentStreak",
+                "weeklyAyahs",
+                "monthlyAyahs",
+                "sort_day_words",
+                "sort_day_ayahs",
+                "sort_day_points",
+                "sort_week_words",
+                "sort_week_ayahs",
+                "sort_week_points",
+                "sort_month_words",
+                "sort_month_ayahs",
+                "sort_month_points"
+            ],
+            "$uid": {
+                ".write": "auth != null && (auth.uid == $uid || auth.uid == '4O3vxnEhtcOeqQsXbbpzAfrl0W22')",
+                ".validate": "newData.hasChildren(['displayName', 'totalPoints', 'lastUpdated']) && newData.child('displayName').isString() && newData.child('displayName').val().length <= 50 && newData.child('totalPoints').isNumber() && newData.child('totalPoints').val() >= 0 && (!data.exists() || !data.child('totalPoints').exists() || newData.child('totalPoints').val() <= data.child('totalPoints').val() + 50000)",
+                "totalWords": {
+                    ".validate": "newData.isNumber() && newData.val() >= 0"
+                },
+                "sort_day_words": {
+                    ".validate": "newData.isString() && newData.val().matches(/^\\d{4}-\\d{2}-\\d{2}_\\d{8}$/)"
+                },
+                "sort_day_ayahs": {
+                    ".validate": "newData.isString() && newData.val().matches(/^\\d{4}-\\d{2}-\\d{2}_\\d{8}$/)"
+                },
+                "sort_day_points": {
+                    ".validate": "newData.isString() && newData.val().matches(/^\\d{4}-\\d{2}-\\d{2}_\\d{8}$/)"
+                },
+                "sort_week_words": {
+                    ".validate": "newData.isString() && newData.val().matches(/^\\d{4}-\\d{2}-\\d{2}_\\d{8}$/)"
+                },
+                "sort_week_ayahs": {
+                    ".validate": "newData.isString() && newData.val().matches(/^\\d{4}-\\d{2}-\\d{2}_\\d{8}$/)"
+                },
+                "sort_week_points": {
+                    ".validate": "newData.isString() && newData.val().matches(/^\\d{4}-\\d{2}-\\d{2}_\\d{8}$/)"
+                },
+                "sort_month_words": {
+                    ".validate": "newData.isString() && newData.val().matches(/^\\d{4}-\\d{2}-\\d{2}_\\d{8}$/)"
+                },
+                "sort_month_ayahs": {
+                    ".validate": "newData.isString() && newData.val().matches(/^\\d{4}-\\d{2}-\\d{2}_\\d{8}$/)"
+                },
+                "sort_month_points": {
+                    ".validate": "newData.isString() && newData.val().matches(/^\\d{4}-\\d{2}-\\d{2}_\\d{8}$/)"
+                }
+            }
+        },
+        "globalStats": {
+            ".read": true,
+            ".write": false,
+            "totalPointsDistributed": {
+                ".write": "auth != null"
+            }
+        },
+        "diagnostics": {
+            ".read": false,
+            "stuck": {
+                ".read": "auth != null && auth.uid == '4O3vxnEhtcOeqQsXbbpzAfrl0W22'",
+                ".write": true,
+                "$pushId": {
+                    ".validate": "newData.hasChildren(['timestamp', 'stuckWordIndex']) && newData.child('stuckWordIndex').isNumber()"
+                }
+            },
+            "bug-reports": {
+                ".read": "auth != null && auth.uid == '4O3vxnEhtcOeqQsXbbpzAfrl0W22'",
+                ".write": true,
+                "$pushId": {
+                    ".validate": "newData.hasChildren(['timestamp', 'type'])"
+                }
+            },
+            "suspicious-points": {
+                ".read": "auth != null && auth.uid == '4O3vxnEhtcOeqQsXbbpzAfrl0W22'",
+                ".write": true,
+                ".indexOn": ["timestampMs", "userId", "risk/severity"],
+                "$pushId": {
+                    ".validate": "newData.hasChildren(['timestamp', 'violation', 'risk', 'device', 'browser'])"
+                }
+            },
+            "high-priority-alerts": {
+                ".read": "auth != null && auth.uid == '4O3vxnEhtcOeqQsXbbpzAfrl0W22'",
+                ".write": true,
+                ".indexOn": ["serverTimestamp", "userId", "severity"],
+                "$pushId": {
+                    ".validate": "newData.hasChildren(['id', 'userId', 'timestamp', 'severity', 'attemptedPoints'])"
+                }
+            }
+        }
+    }
+}

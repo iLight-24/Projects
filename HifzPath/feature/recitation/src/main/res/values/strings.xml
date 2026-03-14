@@ -1,0 +1,11 @@
+<resources>
+    <!-- Footer -->
+    <string name="footer_copyright">© 2026 Quran Recitation &amp; Memorization Trainer.</string>
+    <string name="footer_tagline">Recite, Reveal, Memorize.</string>
+    <string name="footer_links">About | Privacy | Contact Us</string>
+
+    <!-- Debug -->
+    <string name="debug_info">Debug Info</string>
+    <string name="debug_recognized">Recognized: %s</string>
+    <string name="debug_threshold">Threshold: %1$s | Failures: %2$d</string>
+</resources>

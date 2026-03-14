@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notifications_title">Notifications</string>
+    <string name="back">Back</string>
+
+    <!-- Permission Warnings -->
+    <string name="notif_permission_needed">Notification permission is required to send reminders. Please grant it to receive Quran reminders.</string>
+    <string name="notif_grant_permission">Grant Permission</string>
+    <string name="notif_exact_alarm_needed">Exact alarm permission is needed for time-based reminders. Please enable it in system settings.</string>
+    <string name="notif_open_settings">Open Settings</string>
+
+    <!-- Section Titles -->
+    <string name="section_daily_reminder">Daily Recitation</string>
+    <string name="section_azkar">Azkar Reminders</string>
+    <string name="section_friday_kahf">Friday Al-Kahf</string>
+    <string name="section_streak">Streak Protection</string>
+    <string name="section_ayah_of_day">Ayah of the Day</string>
+
+    <!-- Daily Reminder -->
+    <string name="daily_reminder_title">Daily Recitation Reminder</string>
+    <string name="daily_reminder_subtitle">Get reminded to practice your daily Quran recitation</string>
+
+    <!-- Azkar -->
+    <string name="azkar_morning_title">Morning Azkar</string>
+    <string name="azkar_morning_subtitle">Reminder for morning remembrance after Fajr</string>
+    <string name="azkar_evening_title">Evening Azkar</string>
+    <string name="azkar_evening_subtitle">Reminder for evening remembrance before Maghrib</string>
+
+    <!-- Friday Al-Kahf -->
+    <string name="friday_kahf_title">Surah Al-Kahf</string>
+    <string name="friday_kahf_subtitle">Weekly reminder to read Surah Al-Kahf on Friday</string>
+
+    <!-- Streak -->
+    <string name="streak_reminder_title">Streak Reminder</string>
+    <string name="streak_reminder_subtitle">Get alerted if you haven\'t recited today to keep your streak alive</string>
+
+    <!-- Ayah of the Day -->
+    <string name="ayah_of_day_title">Daily Ayah</string>
+    <string name="ayah_of_day_subtitle">Receive a Quran verse for daily reflection</string>
+
+    <!-- Time Picker -->
+    <string name="scheduled_at">Scheduled at %s</string>
+    <string name="select_time">Select Time</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+</resources>

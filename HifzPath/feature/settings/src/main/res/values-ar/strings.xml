@@ -1,0 +1,62 @@
+<resources>
+    <!-- Settings screen title -->
+    <string name="settings_title">الإعدادات</string>
+
+    <!-- Recitation settings -->
+    <string name="section_recitation">إعدادات التلاوة</string>
+    <string name="auto_transition_title">الانتقال التلقائي</string>
+    <string name="auto_transition_subtitle">الانتقال تلقائيًا للآية التالية</string>
+    <string name="always_on_mic_title">الميكروفون المستمر</string>
+    <string name="always_on_mic_subtitle">إبقاء الميكروفون مفتوحًا بين الآيات</string>
+    <string name="reveal_on_interim_title">الكشف عند النطق المؤقت</string>
+    <string name="reveal_on_interim_subtitle">إظهار الكلمات أثناء التعرف المؤقت</string>
+
+    <!-- Display settings -->
+    <string name="section_display">إعدادات العرض</string>
+    <string name="dark_mode_title">الوضع الداكن</string>
+    <string name="dark_mode_subtitle">استخدام المظهر الداكن</string>
+    <string name="language_title">اللغة</string>
+    <string name="language_subtitle">اختر لغة التطبيق</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">العربية</string>
+
+    <!-- Account -->
+    <string name="section_account">الحساب</string>
+    <string name="signed_in_as">مسجل الدخول كـ: %s</string>
+    <string name="sign_out">تسجيل الخروج</string>
+    <string name="not_signed_in">غير مسجل الدخول</string>
+    <string name="sign_in_guest">دخول كضيف</string>
+    <string name="connect_with_google">الربط بحساب Google</string>
+    <string name="signed_in_anonymous">مسجل الدخول كضيف</string>
+
+    <!-- Profile -->
+    <string name="profile_title">الملف الشخصي</string>
+    <string name="total_points">مجموع النقاط</string>
+    <string name="level">المستوى %d</string>
+    <string name="current_streak">التتابع الحالي</string>
+    <string name="longest_streak">أطول تتابع</string>
+    <string name="days">%d أيام</string>
+    <string name="ayahs_completed">آيات مكتملة</string>
+    <string name="words_recited">كلمات تُليت</string>
+    <string name="session_time">وقت الجلسة</string>
+    <string name="rank">المرتبة</string>
+    <string name="progress_to_next">%d%% للمستوى التالي</string>
+    <string name="member_since">عضو منذ %s</string>
+    <string name="stats">الإحصائيات</string>
+    <string name="activity">النشاط</string>
+
+    <!-- Sign-in benefits (profile screen) -->
+    <string name="sign_in_hero_title">أطلق إمكاناتك الكاملة</string>
+    <string name="sign_in_hero_subtitle">سجّل الدخول لحفظ تقدّمك، والتنافس في لوحة المتصدرين، وعدم فقدان رحلة الحفظ أبدًا</string>
+    <string name="sign_in_benefits_header">لماذا تسجّل الدخول؟</string>
+    <string name="benefit_sync_title">المزامنة بين الأجهزة</string>
+    <string name="benefit_sync_desc">تقدّمك في الحفظ والتتابع والإحصائيات تتزامن تلقائيًا مع كل أجهزتك</string>
+    <string name="benefit_leaderboard_title">تنافس في لوحة المتصدرين</string>
+    <string name="benefit_leaderboard_desc">شاهد ترتيبك بين الحفّاظ حول العالم وحافظ على حماسك</string>
+    <string name="benefit_backup_title">نسخ احتياطي سحابي</string>
+    <string name="benefit_backup_desc">لا تفقد تقدّمك أبدًا — بياناتك محفوظة بأمان حتى لو غيّرت جهازك</string>
+    <string name="benefit_stats_title">إحصائيات تفصيلية</string>
+    <string name="benefit_stats_desc">تتبّع الآيات المكتملة والكلمات المتلوّة ووقت الجلسة ومراحل حفظك</string>
+    <string name="benefit_streaks_title">التتابع والتحفيز</string>
+    <string name="benefit_streaks_desc">ابنِ تتابعًا يوميًا واكسب نقاطًا وارتقِ بمستواك في رحلتك مع القرآن</string>
+</resources>

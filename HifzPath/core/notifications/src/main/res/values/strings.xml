@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Notification Channels -->
+    <string name="channel_daily_reminder">Daily Recitation Reminder</string>
+    <string name="channel_daily_reminder_desc">Reminds you to practice your daily Quran recitation</string>
+    <string name="channel_streak">Streak Protection</string>
+    <string name="channel_streak_desc">Alerts you before your recitation streak resets</string>
+    <string name="channel_friday_kahf">Friday Al-Kahf</string>
+    <string name="channel_friday_kahf_desc">Reminds you to read Surah Al-Kahf every Friday</string>
+    <string name="channel_azkar">Azkar Reminders</string>
+    <string name="channel_azkar_desc">Morning and evening Azkar reminders</string>
+    <string name="channel_ayah_of_day">Ayah of the Day</string>
+    <string name="channel_ayah_of_day_desc">A daily Quran verse for reflection</string>
+
+    <!-- Notification Content -->
+    <string name="notif_daily_title">Time to Recite 📖</string>
+    <string name="notif_daily_body">Your daily Quran recitation awaits. Even a few ayahs bring immense reward.</string>
+    <string name="notif_azkar_morning_title">Morning Azkar ☀️</string>
+    <string name="notif_azkar_morning_body">Start your day with morning remembrance of Allah.</string>
+    <string name="notif_azkar_evening_title">Evening Azkar 🌙</string>
+    <string name="notif_azkar_evening_body">End your day with evening remembrance of Allah.</string>
+    <string name="notif_kahf_title">Jumu\'ah Mubarak 🕌</string>
+    <string name="notif_kahf_body">It is Sunnah to read Surah Al-Kahf on Friday. Tap to begin reading.</string>
+    <string name="notif_streak_title">Keep Your Streak Alive 🔥</string>
+    <string name="notif_streak_body">You haven\'t recited today! Open the app to protect your streak.</string>
+    <string name="notif_ayah_title">Ayah of the Day ✨</string>
+    <string name="notif_ayah_body">Reflect on a verse from the Quran today.</string>
+</resources>

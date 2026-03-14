@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notifications_title">الإشعارات</string>
+    <string name="back">رجوع</string>
+
+    <!-- Permission Warnings -->
+    <string name="notif_permission_needed">يلزم إذن الإشعارات لإرسال التذكيرات. يرجى منحه لتلقّي تذكيرات القرآن.</string>
+    <string name="notif_grant_permission">منح الإذن</string>
+    <string name="notif_exact_alarm_needed">يلزم إذن التنبيه الدقيق للتذكيرات المحددة بوقت. يرجى تفعيله من إعدادات النظام.</string>
+    <string name="notif_open_settings">فتح الإعدادات</string>
+
+    <!-- Section Titles -->
+    <string name="section_daily_reminder">التلاوة اليومية</string>
+    <string name="section_azkar">تذكير الأذكار</string>
+    <string name="section_friday_kahf">سورة الكهف - الجمعة</string>
+    <string name="section_streak">حماية السلسلة</string>
+    <string name="section_ayah_of_day">آية اليوم</string>
+
+    <!-- Daily Reminder -->
+    <string name="daily_reminder_title">تذكير التلاوة اليومية</string>
+    <string name="daily_reminder_subtitle">تذكير بممارسة تلاوة القرآن يوميًا</string>
+
+    <!-- Azkar -->
+    <string name="azkar_morning_title">أذكار الصباح</string>
+    <string name="azkar_morning_subtitle">تذكير بأذكار الصباح بعد الفجر</string>
+    <string name="azkar_evening_title">أذكار المساء</string>
+    <string name="azkar_evening_subtitle">تذكير بأذكار المساء قبل المغرب</string>
+
+    <!-- Friday Al-Kahf -->
+    <string name="friday_kahf_title">سورة الكهف</string>
+    <string name="friday_kahf_subtitle">تذكير أسبوعي بقراءة سورة الكهف يوم الجمعة</string>
+
+    <!-- Streak -->
+    <string name="streak_reminder_title">تذكير السلسلة</string>
+    <string name="streak_reminder_subtitle">تنبيه إذا لم تتلُ اليوم للحفاظ على سلسلتك</string>
+
+    <!-- Ayah of the Day -->
+    <string name="ayah_of_day_title">آية يومية</string>
+    <string name="ayah_of_day_subtitle">تلقّي آية قرآنية يومية للتدبّر</string>
+
+    <!-- Time Picker -->
+    <string name="scheduled_at">مُجدوَل في %s</string>
+    <string name="select_time">اختر الوقت</string>
+    <string name="confirm">تأكيد</string>
+    <string name="cancel">إلغاء</string>
+</resources>

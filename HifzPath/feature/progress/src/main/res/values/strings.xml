@@ -1,0 +1,50 @@
+<resources>
+    <string name="progress_title">Progress</string>
+    <string name="overall_progress">Total Progress</string>
+    <string name="ayah_count">%1$d / %2$d ayahs</string>
+    <string name="ayah_memorized_count">%1$d / %2$d ayahs memorized</string>
+    <string name="surahs_section">Surahs</string>
+    <string name="tab_recitation">Recitation</string>
+    <string name="tab_memorization">Memorization</string>
+    <string name="recitation_progress">Recitation Progress</string>
+    <string name="memorization_progress">Memorization Progress</string>
+    <string name="stat_started">Started</string>
+    <string name="stat_completed">Completed</string>
+    <string name="stat_khatms">Completions</string>
+    <string name="stat_memorized">Memorized</string>
+    <!-- SurahDetailScreen -->
+    <string name="surah_progress">Surah Progress</string>
+    <string name="back">Back</string>
+    <string name="surah_info">%1$d Ayahs • %2$s</string>
+    <string name="continue_from_ayah">Continue from last recited (%1$d)</string>
+    <string name="review">Revision</string>
+    <string name="stat_recitations">Recitations</string>
+    <string name="stat_mem_khatms">Memorized</string>
+    <string name="stat_last_activity">Last Active</string>
+    <string name="ayah_progress_title">Ayah Progress</string>
+    <string name="legend_recited">Recited</string>
+    <string name="legend_memorized">Memorized</string>
+    <string name="legend_unvisited">Not Started</string>
+    <!-- Stat descriptions -->
+    <string name="stat_started_desc">Surahs begun</string>
+    <string name="stat_completed_desc">Surahs 100%</string>
+    <string name="stat_khatms_desc">Full Quran</string>
+    <string name="stat_memorized_desc">Surahs memorized</string>
+    <!-- Memorize review -->
+    <string name="memorize_review">Test Memory</string>
+    <!-- Smart resume -->
+    <string name="continue_next_ayah">Continue (Ayah %1$d)</string>
+    <string name="missing_ayahs">Missing Ayahs</string>
+    <!-- Reset progress -->
+    <string name="reset_progress">Reset Progress</string>
+    <string name="reset_surah_progress">Reset %1$s</string>
+    <string name="reset_surah_message">Select what to reset for this surah. Your leaderboard stats (points, streaks, badges) will not be affected.</string>
+    <string name="reset_recitation">Recitation Progress</string>
+    <string name="reset_memorization">Memorization Progress</string>
+    <string name="reset_khatms">Completion Counts</string>
+    <string name="reset_confirm_title">Are you sure?</string>
+    <string name="reset_confirm_message">This action cannot be undone. Selected progress will be permanently deleted.</string>
+    <string name="reset_confirm_checkbox">I understand this data will be deleted forever and cannot be recovered</string>
+    <string name="reset_yes">Yes, Reset</string>
+    <string name="cancel">Cancel</string>
+</resources>

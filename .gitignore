@@ -1,0 +1,13 @@
+# Gradle and Android build files
+HifzPath/.gradle/
+HifzPath/build/
+HifzPath/**/build/
+HifzPath/local.properties
+HifzPath/.idea/
+
+# Web/Node build files
+quran-recitation-recognizer/node_modules/
+
+# General IDE/OS files
+.DS_Store
+*.iml

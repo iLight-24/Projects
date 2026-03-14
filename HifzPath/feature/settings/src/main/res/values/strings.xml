@@ -1,0 +1,62 @@
+<resources>
+    <!-- Settings screen title -->
+    <string name="settings_title">Settings</string>
+
+    <!-- Recitation settings -->
+    <string name="section_recitation">Recitation Settings</string>
+    <string name="auto_transition_title">Auto Transition</string>
+    <string name="auto_transition_subtitle">Automatically move to next ayah</string>
+    <string name="always_on_mic_title">Continuous Microphone</string>
+    <string name="always_on_mic_subtitle">Keep microphone open between ayahs</string>
+    <string name="reveal_on_interim_title">Reveal on Interim Speech</string>
+    <string name="reveal_on_interim_subtitle">Show words during interim recognition</string>
+
+    <!-- Display settings -->
+    <string name="section_display">Display Settings</string>
+    <string name="dark_mode_title">Dark Mode</string>
+    <string name="dark_mode_subtitle">Use dark theme</string>
+    <string name="language_title">Language</string>
+    <string name="language_subtitle">Choose app language</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">العربية</string>
+
+    <!-- Account -->
+    <string name="section_account">Account</string>
+    <string name="signed_in_as">Signed in as: %s</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="not_signed_in">Not signed in</string>
+    <string name="sign_in_guest">Sign in as Guest</string>
+    <string name="connect_with_google">Connect with Google</string>
+    <string name="signed_in_anonymous">Signed in as Guest</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="total_points">Total Points</string>
+    <string name="level">Level %d</string>
+    <string name="current_streak">Current Streak</string>
+    <string name="longest_streak">Longest Streak</string>
+    <string name="days">%d days</string>
+    <string name="ayahs_completed">Ayahs Completed</string>
+    <string name="words_recited">Words Recited</string>
+    <string name="session_time">Session Time</string>
+    <string name="rank">Rank</string>
+    <string name="progress_to_next">%d%% to next level</string>
+    <string name="member_since">Member since %s</string>
+    <string name="stats">Statistics</string>
+    <string name="activity">Activity</string>
+
+    <!-- Sign-in benefits (profile screen) -->
+    <string name="sign_in_hero_title">Unlock Your Full Potential</string>
+    <string name="sign_in_hero_subtitle">Sign in to save your progress, compete on leaderboards, and never lose your memorization journey</string>
+    <string name="sign_in_benefits_header">Why Sign In?</string>
+    <string name="benefit_sync_title">Sync Across Devices</string>
+    <string name="benefit_sync_desc">Your memorization progress, streaks, and stats sync automatically to every device</string>
+    <string name="benefit_leaderboard_title">Compete on Leaderboards</string>
+    <string name="benefit_leaderboard_desc">See how you rank among other memorizers worldwide and stay motivated</string>
+    <string name="benefit_backup_title">Cloud Backup</string>
+    <string name="benefit_backup_desc">Never lose your progress — your data is safely stored even if you switch devices</string>
+    <string name="benefit_stats_title">Detailed Statistics</string>
+    <string name="benefit_stats_desc">Track ayahs completed, words recited, session time, and your memorization milestones</string>
+    <string name="benefit_streaks_title">Streaks &amp; Motivation</string>
+    <string name="benefit_streaks_desc">Build daily streaks, earn points, and level up as you grow in your Quran journey</string>
+</resources>

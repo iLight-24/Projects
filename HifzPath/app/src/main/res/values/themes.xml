@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HifzPath" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Splash / cold-start window colors -->
+        <item name="android:windowBackground">@color/hifzpath_background_light</item>
+        <item name="android:statusBarColor">@color/hifzpath_background_light</item>
+        <item name="android:navigationBarColor">@color/hifzpath_background_light</item>
+    </style>
+</resources>

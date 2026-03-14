@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">HifzPath</string>
+
+    <!-- Drawer / Nav -->
+    <string name="nav_recitation">Recitation</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_quiz">Quiz</string>
+    <string name="nav_leaderboard">Leaderboard</string>
+    <string name="nav_multiplayer">Multiplayer</string>
+    <string name="nav_azkar">Azkar</string>
+    <string name="nav_mushaf">Mushaf</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="drawer_tagline">Recite, Reveal, Memorize</string>
+    <string name="coming_soon">%s - Coming Soon</string>
+
+    <!-- Drawer sections -->
+    <string name="drawer_section_navigate">Navigate</string>
+    <string name="drawer_section_features">Features</string>
+    <string name="drawer_section_help">Help &amp; Support</string>
+    <string name="drawer_sign_in">Sign in to track progress</string>
+    <string name="drawer_footer">Made for the Ummah</string>
+    <string name="drawer_streak">%d day streak</string>
+    <string name="drawer_points">%d points</string>
+
+    <!-- Common -->
+    <string name="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</string>
+    <string name="start_recording">Start Recording</string>
+    <string name="stop_recording">Stop Recording</string>
+    <string name="retry">Retry</string>
+    <string name="continue_text">Continue</string>
+    <string name="loading">Loading…</string>
+
+    <!-- Recitation footer -->
+    <string name="footer_copyright">© 2026 Quran Recitation &amp; Memorization Trainer.</string>
+    <string name="footer_tagline">Recite, Reveal, Memorize.</string>
+    <string name="footer_links">About | Privacy | Contact Us</string>
+
+    <!-- Recitation debug / errors -->
+    <string name="debug_info">Debug Info</string>
+    <string name="debug_recognized">Recognized: %s</string>
+    <string name="debug_threshold">Threshold: %1$s | Failures: %2$d</string>
+    <string name="error_ayah_not_found">Ayah not found</string>
+    <string name="error_load_ayah">Failed to load ayah: %s</string>
+    <string name="fallback_surah_name">Surah %d</string>
+
+    <!-- Speech errors -->
+    <string name="error_speech_not_available">Speech recognition not available on this device</string>
+    <string name="error_network">Network error — check connection</string>
+    <string name="error_mic_permission">Microphone permission denied</string>
+    <string name="error_speech_service">Speech recognition service error</string>
+    <string name="error_speech_code">Speech error code: %d</string>
+    <string name="error_speech_retries">Could not start speech recognition after %d retries</string>
+    <string name="error_no_speech">No speech detected</string>
+</resources>

@@ -1,0 +1,49 @@
+<resources>
+    <string name="progress_title">التقدم</string>
+    <string name="overall_progress">إجمالي التقدم</string>
+    <string name="ayah_count">%1$d / %2$d آية</string>
+    <string name="ayah_memorized_count">%1$d / %2$d آية محفوظة</string>
+    <string name="surahs_section">السور</string>
+    <string name="tab_recitation">التلاوة</string>
+    <string name="tab_memorization">الحفظ</string>
+    <string name="recitation_progress">تقدم التلاوة</string>
+    <string name="memorization_progress">تقدم الحفظ</string>
+    <string name="stat_started">بدأت</string>
+    <string name="stat_completed">مكتملة</string>
+    <string name="stat_khatms">ختمات</string>
+    <string name="stat_memorized">محفوظة</string>
+    <!-- SurahDetailScreen -->
+    <string name="surah_progress">تقدم السورة</string>
+    <string name="back">رجوع</string>
+    <string name="surah_info">%1$d آيات • %2$s</string>
+    <string name="continue_from_ayah">متابعة من آخر آية (%1$d)</string>
+    <string name="review">مراجعة</string>
+    <string name="stat_recitations">تلاوات</string>
+    <string name="stat_mem_khatms">ختمات حفظ</string>
+    <string name="stat_last_activity">آخر نشاط</string>
+    <string name="ayah_progress_title">تقدم الآيات</string>
+    <string name="legend_recited">تمت تلاوتها</string>
+    <string name="legend_memorized">محفوظة</string>
+    <string name="legend_unvisited">لم تُزَر</string>
+    <!-- Stat descriptions -->
+    <string name="stat_completed_desc">سور مكتملة ١٠٠٪</string>
+    <string name="stat_khatms_desc">ختمة كاملة</string>
+    <string name="stat_memorized_desc">سور تم حفظها</string>
+    <!-- Memorize review -->
+    <string name="memorize_review">مراجعة الحفظ</string>
+    <!-- Smart resume -->
+    <string name="continue_next_ayah">متابعة (آية %1$d)</string>
+    <string name="missing_ayahs">آيات ناقصة</string>
+    <!-- Reset progress -->
+    <string name="reset_progress">إعادة تعيين التقدم</string>
+    <string name="reset_surah_progress">إعادة تعيين %1$s</string>
+    <string name="reset_surah_message">اختر ما تريد إعادة تعيينه لهذه السورة. لن تتأثر إحصائيات لوحة المتصدرين (النقاط، السلاسل، الشارات).</string>
+    <string name="reset_recitation">تقدم التلاوة</string>
+    <string name="reset_memorization">تقدم الحفظ</string>
+    <string name="reset_khatms">عدد الختمات</string>
+    <string name="reset_confirm_title">هل أنت متأكد؟</string>
+    <string name="reset_confirm_message">لا يمكن التراجع عن هذا الإجراء. سيتم حذف التقدم المحدد نهائيًا.</string>
+    <string name="reset_confirm_checkbox">أفهم أن هذه البيانات ستُحذف نهائيًا ولا يمكن استعادتها</string>
+    <string name="reset_yes">نعم، إعادة تعيين</string>
+    <string name="cancel">إلغاء</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Notification Channels -->
+    <string name="channel_daily_reminder">تذكير التلاوة اليومية</string>
+    <string name="channel_daily_reminder_desc">يذكّرك بممارسة تلاوة القرآن يوميًا</string>
+    <string name="channel_streak">حماية السلسلة</string>
+    <string name="channel_streak_desc">ينبّهك قبل انقطاع سلسلة التلاوة</string>
+    <string name="channel_friday_kahf">سورة الكهف يوم الجمعة</string>
+    <string name="channel_friday_kahf_desc">يذكّرك بقراءة سورة الكهف كل جمعة</string>
+    <string name="channel_azkar">تذكير الأذكار</string>
+    <string name="channel_azkar_desc">تذكير بأذكار الصباح والمساء</string>
+    <string name="channel_ayah_of_day">آية اليوم</string>
+    <string name="channel_ayah_of_day_desc">آية قرآنية يومية للتدبّر</string>
+
+    <!-- Notification Content -->
+    <string name="notif_daily_title">حان وقت التلاوة 📖</string>
+    <string name="notif_daily_body">تلاوتك اليومية بانتظارك. حتى آيات قليلة فيها أجر عظيم.</string>
+    <string name="notif_azkar_morning_title">أذكار الصباح ☀️</string>
+    <string name="notif_azkar_morning_body">ابدأ يومك بذكر الله في أذكار الصباح.</string>
+    <string name="notif_azkar_evening_title">أذكار المساء 🌙</string>
+    <string name="notif_azkar_evening_body">اختم يومك بذكر الله في أذكار المساء.</string>
+    <string name="notif_kahf_title">جمعة مباركة 🕌</string>
+    <string name="notif_kahf_body">من السنّة قراءة سورة الكهف يوم الجمعة. اضغط لبدء القراءة.</string>
+    <string name="notif_streak_title">حافظ على سلسلتك 🔥</string>
+    <string name="notif_streak_body">لم تتلُ اليوم بعد! افتح التطبيق للحفاظ على سلسلتك.</string>
+    <string name="notif_ayah_title">آية اليوم ✨</string>
+    <string name="notif_ayah_body">تدبّر آية من القرآن الكريم اليوم.</string>
+</resources>
